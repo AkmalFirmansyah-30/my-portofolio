@@ -61,24 +61,26 @@ export const StarBackground = () => {
 
     return <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         {stars.map((star) => (
-            <div key={star.id} className="star animate-pulse-subtle" style={{
+            <div key={star.id} className="star animate-pulse-subtle rounded-full bg-foreground/20 dark:bg-white" style={{
                 width: star.size + "px",
                 height: star.size + "px",
                 left: star.x + "%",
                 top: star.y + "%",
                 opacity: star.opacity,
                 animationDuration: star.animationDuration + "s",
+                boxShadow: "0 0 6px 1px rgba(120, 120, 180, 0.2)",
             }}/>
         ))}
 
         {meteors.map((meteor) => (
-            <div key={meteor.id} className="meteor animate-meteor" style={{
+            <div key={meteor.id} className="meteor animate-meteor rounded-full bg-gradient-to-r from-foreground/30 via-foreground/20 to-transparent dark:from-white dark:via-white dark:to-transparent" style={{
                 width: meteor.size * 50 + "px",
                 height: meteor.size * 2 + "px",
                 left: meteor.x + "%",
                 top: meteor.y + "%",
                 animationDelay: meteor.delay,
                 animationDuration: meteor.animationDuration + "s",
+                boxShadow: "0 0 6px 1px rgba(120, 120, 180, 0.15)",
             }}/>
         ))}
     </div>;

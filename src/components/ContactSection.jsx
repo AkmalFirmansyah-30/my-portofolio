@@ -1,5 +1,5 @@
 // src/components/ContactSection.jsx
-import { Mail, Phone, MapPin, Linkedin, Twitter, Instagram, Github } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Instagram, Github } from "lucide-react";
 
 export const ContactSection = () => {
   return (
@@ -8,7 +8,7 @@ export const ContactSection = () => {
         {/* Kiri - Informasi Kontak */}
         <div>
           <h2 className="text-4xl font-bold mb-4">
-            Hubungi <span className="text-purple-400">Saya</span>
+            Hubungi <span className="text-primary">Saya</span>
           </h2>
           <p className="mb-10 text-muted-foreground">
             Punya proyek atau ingin berkolaborasi? Jangan ragu untuk menghubungi saya.
@@ -17,32 +17,32 @@ export const ContactSection = () => {
 
           <div className="space-y-6">
             <div className="flex items-center space-x-4">
-              <div className="p-3 bg-purple-600 rounded-full">
-                <Mail className="w-6 h-6 text-white" />
+              <div className="p-3 bg-primary rounded-full">
+                <Mail className="w-6 h-6 text-primary-foreground" />
               </div>
               <div>
                 <h4 className="font-semibold">Email</h4>
-                <p className="text-muted-foreground">hello@gmail.com</p>
+                <p className="text-muted-foreground">firmansyahakmal289@gmail.com</p>
               </div>
             </div>
 
             <div className="flex items-center space-x-4">
-              <div className="p-3 bg-purple-600 rounded-full">
-                <Phone className="w-6 h-6 text-white" />
+              <div className="p-3 bg-primary rounded-full">
+                <Phone className="w-6 h-6 text-primary-foreground" />
               </div>
               <div>
                 <h4 className="font-semibold">Telepon</h4>
-                <p className="text-muted-foreground">+62 812-3456-7890</p>
+                <p className="text-muted-foreground">+62 823-1333-9426</p>
               </div>
             </div>
 
             <div className="flex items-center space-x-4">
-              <div className="p-3 bg-purple-600 rounded-full">
-                <MapPin className="w-6 h-6 text-white" />
+              <div className="p-3 bg-primary rounded-full">
+                <MapPin className="w-6 h-6 text-primary-foreground" />
               </div>
               <div>
                 <h4 className="font-semibold">Lokasi</h4>
-                <p className="text-muted-foreground">Jakarta, Indonesia</p>
+                <p className="text-muted-foreground">Kab. Cilacap, Jawa Tengah</p>
               </div>
             </div>
           </div>
@@ -51,16 +51,13 @@ export const ContactSection = () => {
           <div className="mt-10 text-center">
             <h4 className="font-semibold mb-4">Terhubung dengan Saya</h4>
             <div className="flex justify-center space-x-5 text-muted-foreground">
-              <a href="#" className="hover:text-purple-400">
+              <a href="https://www.linkedin.com/in/akmalfirmansyah" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition">
                 <Linkedin />
               </a>
-              <a href="#" className="hover:text-purple-400">
-                <Twitter />
-              </a>
-              <a href="#" className="hover:text-purple-400">
+              <a href="https://instagram.com/akmalfirmansyah" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition">
                 <Instagram />
               </a>
-              <a href="#" className="hover:text-purple-400">
+              <a href="https://github.com/akmalfirmansyah" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition">
                 <Github />
               </a>
             </div>
@@ -68,36 +65,36 @@ export const ContactSection = () => {
         </div>
 
         {/* Kanan - Formulir */}
-        <div className="bg-card p-8 rounded-xl shadow-lg">
+        <div className="bg-card p-8 rounded-xl shadow-xs border border-border">
           <h3 className="text-xl font-semibold mb-6">Kirim Pesan</h3>
           <form className="space-y-5">
             <div>
-              <label className="block text-sm mb-2">Nama Anda</label>
+              <label className="block text-sm mb-2 font-medium">Nama Anda</label>
               <input
                 type="text"
                 placeholder="Nama Lengkap..."
-                className="w-full px-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:border-purple-400"
+                className="w-full px-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/30 transition"
               />
             </div>
             <div>
-              <label className="block text-sm mb-2">Email Anda</label>
+              <label className="block text-sm mb-2 font-medium">Email Anda</label>
               <input
                 type="email"
                 placeholder="emailanda@gmail.com"
-                className="w-full px-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:border-purple-400"
+                className="w-full px-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/30 transition"
               />
             </div>
             <div>
-              <label className="block text-sm mb-2">Pesan Anda</label>
+              <label className="block text-sm mb-2 font-medium">Pesan Anda</label>
               <textarea
                 rows="4"
                 placeholder="Halo, saya ingin membicarakan tentang..."
-                className="w-full px-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:border-purple-400"
+                className="w-full px-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/30 transition"
               ></textarea>
             </div>
             <button
               type="submit"
-              className="w-full py-3 bg-purple-600 hover:bg-purple-700 rounded-lg text-white font-semibold transition"
+              className="w-full py-3 bg-primary hover:bg-primary/90 rounded-lg text-primary-foreground font-semibold transition shadow-md hover:shadow-lg"
             >
               Kirim Pesan ✈️
             </button>

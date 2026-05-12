@@ -5,10 +5,11 @@ import { ThemeToggle } from "./ThemeToggle";
 
 const navItems = [
   { name: "Home", href: "#hero" },
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Contact", href: "#contact" },
+  { name: "Tentang", href: "#about" },
+  { name: "Keahlian", href: "#skills" },
+  { name: "Sertifikasi", href: "#certifications" },
+  { name: "Proyek", href: "#projects" },
+  { name: "Kontak", href: "#contact" },
 ];
 
 export const Navbar = () => {
@@ -28,7 +29,7 @@ export const Navbar = () => {
       className={cn(
         "fixed top-0 w-full z-50 transition-all duration-300",
         isScrolled
-          ? "py-3 bg-background/80 backdrop-blur-md shadow-md"
+          ? "py-3 bg-background/90 backdrop-blur-md shadow-sm border-b border-border"
           : "py-5"
       )}
     >

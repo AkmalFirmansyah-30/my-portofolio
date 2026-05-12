@@ -1,33 +1,44 @@
 import { useState } from "react";
 
 const skills = [
-  // Frontend
-  { name: "HTML/CSS", level: 95, category: "frontend" },
-  { name: "JavaScript", level: 90, category: "frontend" },
-  { name: "React", level: 90, category: "frontend" },
-  { name: "TypeScript", level: 85, category: "frontend" },
+  // Frontend / Hard Skills
+  { name: "HTML/CSS", level: 90, category: "frontend" },
+  { name: "JavaScript", level: 85, category: "frontend" },
+  { name: "React", level: 80, category: "frontend" },
   { name: "Tailwind CSS", level: 90, category: "frontend" },
-  { name: "Next.js", level: 80, category: "frontend" },
+  { name: "WebFlow", level: 75, category: "frontend" },
 
   // Backend
-  { name: "PHP", level: 95, category: "backend" },
-  { name: "Node.js", level: 80, category: "backend" },
-  { name: "Express", level: 75, category: "backend" },
-  { name: "MongoDB", level: 70, category: "backend" },
-  { name: "PostgreSQL", level: 65, category: "backend" },
-  { name: "GraphQL", level: 60, category: "backend" },
+  { name: "PHP", level: 85, category: "backend" },
+  { name: "Laravel", level: 85, category: "backend" },
+  { name: "Node.js", level: 75, category: "backend" },
+  { name: "MySQL", level: 80, category: "backend" },
 
-  // Tools
-  { name: "Git/GitHub", level: 90, category: "tools" },
-  { name: "Docker", level: 70, category: "tools" },
-  { name: "Figma", level: 85, category: "tools" },
+  // Design
+  { name: "Desain Antarmuka (UI)", level: 90, category: "design" },
+  { name: "Desain UX", level: 85, category: "design" },
+  { name: "Desain Web", level: 88, category: "design" },
+  { name: "Figma", level: 85, category: "design" },
+
+  // Tools & Others
+  { name: "Git/GitHub", level: 85, category: "tools" },
   { name: "VS Code", level: 95, category: "tools" },
+  { name: "Responsive Web Design", level: 88, category: "tools" },
 ];
 
 const categoryColors = {
   frontend: "from-pink-500 to-yellow-500",
   backend: "from-blue-500 to-cyan-500",
+  design: "from-purple-500 to-pink-500",
   tools: "from-green-500 to-emerald-500",
+};
+
+const categoryLabels = {
+  all: "Semua",
+  frontend: "Frontend",
+  backend: "Backend",
+  design: "Desain",
+  tools: "Tools",
 };
 
 export const SkillsSection = () => {
@@ -48,23 +59,26 @@ export const SkillsSection = () => {
       <div className="absolute bottom-10 right-10 w-52 h-52 bg-purple-500/10 rounded-full blur-3xl animate-pulse"></div>
 
       <div className="container mx-auto max-w-5xl relative z-10">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          Skill <span className="text-primary">Saya</span>
+        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
+          Keahlian <span className="text-primary">Saya</span>
         </h2>
+        <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-12">
+          Hard Skills & Soft Skills yang saya miliki dari pengalaman kerja, sertifikasi, dan proyek-proyek yang telah saya kerjakan.
+        </p>
 
         {/* Filter Buttons */}
-        <div className="flex justify-center gap-4 mb-10">
-          {["all", "frontend", "backend", "tools"].map((cat) => (
+        <div className="flex justify-center gap-3 mb-10 flex-wrap">
+          {Object.entries(categoryLabels).map(([key, label]) => (
             <button
-              key={cat}
-              onClick={() => setFilter(cat)}
+              key={key}
+              onClick={() => setFilter(key)}
               className={`px-5 py-2 rounded-full text-sm font-medium transition-all ${
-                filter === cat
+                filter === key
                   ? "bg-primary text-white shadow-md"
                   : "bg-muted text-foreground/70 hover:bg-primary/10"
               }`}
             >
-              {cat.charAt(0).toUpperCase() + cat.slice(1)}
+              {label}
             </button>
           ))}
         </div>
@@ -92,6 +106,33 @@ export const SkillsSection = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Soft Skills */}
+        <div className="mt-16">
+          <h3 className="text-2xl font-semibold text-center mb-8">
+            Soft <span className="text-primary">Skills</span>
+          </h3>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[
+              "Problem-solving",
+              "Kemampuan Komunikasi",
+              "Berpikir Kritis",
+              "Disiplin",
+              "Manajemen Stres",
+              "Kerjasama Tim",
+              "Etos Kerja",
+              "Mentoring",
+              "Manajemen Proyek",
+            ].map((softSkill, idx) => (
+              <span
+                key={idx}
+                className="px-5 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium border border-primary/20 hover:bg-primary/20 transition-colors duration-300"
+              >
+                {softSkill}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>
